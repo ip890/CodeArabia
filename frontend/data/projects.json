@@ -1,0 +1,85 @@
+[
+  {
+    "id": "landing-pro",
+    "title": "Aurora Landing",
+    "level": "Newbie",
+    "difficulty": 1,
+    "description": "ابنِ صفحة هبوط متجاوبة من Starter Brief مع semantic HTML وCSS responsive.",
+    "files": {
+      "index.html": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Aurora</title></head><body><header><nav><a href=\"#\">Aurora</a></nav></header><main><section class=\"hero\"><p>حلول رقمية</p><h1>ابنِ واجهة تليق بمنتجك</h1><a class=\"cta\" href=\"#features\">ابدأ</a></section><section id=\"features\"><h2>المزايا</h2></section></main></body></html>",
+      "style.css": "*{box-sizing:border-box}body{margin:0;font-family:system-ui} .hero{min-height:70vh;display:grid;place-items:center;padding:2rem}.cta{display:inline-block;padding:.8rem 1.2rem;border-radius:.7rem}"
+    }
+  },
+  {
+    "id": "task-flow",
+    "title": "TaskFlow",
+    "level": "Junior",
+    "difficulty": 2,
+    "description": "تطبيق مهام بالـDOM وlocalStorage مع حالات empty/loading/error وتصميم responsive.",
+    "files": {
+      "index.html": "<main><h1>TaskFlow</h1><form id=\"task-form\"><label>مهمة <input id=\"task\" required></label><button>إضافة</button></form><ul id=\"list\"></ul></main>",
+      "style.css": "body{font-family:system-ui;max-width:50rem;margin:auto;padding:2rem} li{display:flex;justify-content:space-between;padding:.7rem;border-bottom:1px solid #ddd}",
+      "script.js": "const f=document.querySelector(\"#task-form\");const input=document.querySelector(\"#task\");const list=document.querySelector(\"#list\");f.addEventListener(\"submit\",e=>{e.preventDefault();const li=document.createElement(\"li\");li.textContent=input.value;list.append(li);input.value=\"\";})"
+    }
+  },
+  {
+    "id": "weather-dashboard",
+    "title": "Weather Atlas",
+    "level": "Intermediate",
+    "difficulty": 3,
+    "description": "لوحة طقس تستخدم Fetch وasync/await وحالات loading/error وتعرض بيانات قابلة للتفسير.",
+    "files": {
+      "index.html": "<main><h1>Weather Atlas</h1><form id=\"search\"><input id=\"city\" placeholder=\"مدينة\"><button>بحث</button></form><section id=\"result\"></section></main>",
+      "style.css": "body{font-family:system-ui;max-width:60rem;margin:auto;padding:2rem}#result{margin-top:2rem;padding:2rem;border:1px solid #ddd;border-radius:1rem}",
+      "script.js": "const form=document.querySelector(\"#search\");form.addEventListener(\"submit\",async e=>{e.preventDefault();document.querySelector(\"#result\").textContent=\"جاري البحث...\";})"
+    }
+  },
+  {
+    "id": "commerce-ui",
+    "title": "Commerce UI System",
+    "level": "Advanced",
+    "difficulty": 4,
+    "description": "ابنِ واجهة متجر احترافية مع design tokens وresponsive grid وcart state.",
+    "files": {
+      "index.html": "<main id=\"app\"><header><h1>Commerce</h1></header><section class=\"products\"></section></main>",
+      "style.css": ":root{--brand:#20d69a;--surface:#0b151c;--text:#f5f7f8}body{margin:0;background:var(--surface);color:var(--text);font-family:system-ui}.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:2rem}",
+      "script.js": "const products=[{name:\"Starter\",price:29},{name:\"Pro\",price:59}];document.querySelector(\".products\").innerHTML=products.map(p=>`<article><h2>${p.name}</h2><p>$${p.price}</p></article>`).join(\"\")"
+    }
+  },
+  {
+    "id": "portfolio-capstone",
+    "title": "Developer Portfolio",
+    "level": "Guru",
+    "difficulty": 5,
+    "description": "Capstone يجمع semantic HTML وdesign system وresponsive CSS وJS modules وperformance/accessibility.",
+    "files": {
+      "index.html": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Portfolio</title></head><body><main><h1>اسمي هنا</h1><p>Frontend Developer</p></main></body></html>",
+      "style.css": ":root{color-scheme:dark}body{font-family:system-ui;max-width:70rem;margin:auto;padding:3rem}main{display:grid;gap:1rem}",
+      "script.js": "document.documentElement.dataset.ready=\"true\""
+    }
+  },
+  {
+    "id": "finance-dashboard",
+    "title": "Nile Finance Dashboard",
+    "level": "Intermediate",
+    "difficulty": 3,
+    "description": "لوحة مالية responsive: بطاقات KPI، جدول، حالات loading/empty/error، وفلاتر.",
+    "files": {
+      "index.html": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Nile Finance</title></head><body><main><header><h1>لوحة المالية</h1><p>نظرة سريعة على الأداء.</p></header><section class=\"stats\"><article><b>124,500</b><span>الإيراد</span></article><article><b>1,248</b><span>الطلبات</span></article></section><section><h2>آخر العمليات</h2><table><thead><tr><th>الوصف</th><th>المبلغ</th></tr></thead><tbody><tr><td>اشتراك</td><td>250</td></tr></tbody></table></section></main></body></html>",
+      "style.css": "*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#071016;color:#edf7f4}main{max-width:1100px;margin:auto;padding:40px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.stats article{padding:24px;border:1px solid #29404b;border-radius:18px;background:#0d171f}.stats b{display:block;font-size:28px;color:#20d69a}.stats span{color:#9aaab3}table{width:100%;border-collapse:collapse;margin-top:16px}th,td{padding:14px;border-bottom:1px solid #213844;text-align:right}@media(max-width:700px){main{padding:20px}.stats{grid-template-columns:1fr}}",
+      "script.js": ""
+    }
+  },
+  {
+    "id": "weather-atlas",
+    "title": "Weather Atlas",
+    "level": "Intermediate",
+    "difficulty": 3,
+    "description": "تطبيق طقس يتعامل مع Fetch وloading/error/cache والوصولية.",
+    "files": {
+      "index.html": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Weather Atlas</title></head><body><main><h1>Weather Atlas</h1><form id=\"search\"><label>المدينة <input id=\"city\" required></label><button>بحث</button></form><section id=\"status\" aria-live=\"polite\"></section><article id=\"result\"></article></main></body></html>",
+      "style.css": "body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui;background:linear-gradient(135deg,#08151e,#102b35);color:#fff}main{width:min(680px,92vw);padding:28px;background:#0d171f;border:1px solid #2b4752;border-radius:22px}form{display:flex;gap:10px}input,button{padding:12px;border-radius:10px;border:1px solid #2b4752}input{flex:1;background:#071016;color:#fff}button{background:#20d69a;border:0}@media(max-width:600px){form{flex-direction:column}}",
+      "script.js": "const form=document.querySelector(\"#search\");const status=document.querySelector(\"#status\");form.addEventListener(\"submit\",async e=>{e.preventDefault();status.textContent=\"جاري التحميل…\";await new Promise(r=>setTimeout(r,400));status.textContent=\"جاهز لربط API الطقس الحقيقي.\";});"
+    }
+  }
+]
